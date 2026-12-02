@@ -18,7 +18,7 @@ descrição completa está em `DESCRICAO.md`.
 ├── PLANO.md            o plano feito com a IA
 ├── README.md           este arquivo
 ├── compile_flags.txt   flags para o editor (clangd) achar a pasta include/
-├── exemplos/           arquivos de entrada para testar
+├── exemplos/           cenários de teste, saídas esperadas e o script que roda tudo
 ├── include/            um .hpp por classe
 │   ├── Item.hpp
 │   ├── Inventario.hpp
@@ -43,9 +43,31 @@ dados não entra no repositório (está no `.gitignore`).
 
 Cada arquivo de `exemplos/` é uma sequência de entradas do menu:
 
+| Arquivo | O que testa |
+| --- | --- |
+| `cenario1.txt` | uso normal: coletar, acumular, usar, descartar, as listas, histórico, alterar personagem |
+| `carregar.txt` | roda depois do `cenario1` e mostra que os itens voltaram do arquivo |
+| `entradas_invalidas.txt` | texto onde se espera número, opção inexistente, categoria inválida, peso excedido, nome vazio ou com `;`, item inexistente, força fora do intervalo |
+| `sem_arquivo.txt` | começa sem arquivo de dados: listas vazias e item inexistente |
+| `corrompido.txt` + `dados_corrompidos.txt` | arquivo de dados com uma linha errada: avisa, guarda `.bak` e começa vazio |
+| `fim_sem_sair.txt` | a entrada acaba no meio de uma coleta, sem a opção 0: salva e sai |
+
+Para rodar um cenário à mão (o `rm` garante que ele começa sem arquivo):
+
 ```bash
+rm -f inventario.txt
 ./sistema < exemplos/cenario1.txt
 ```
+
+Para rodar todos e comparar com as saídas esperadas (`exemplos/esperado/`):
+
+```bash
+bash exemplos/rodar_testes.sh
+```
+
+O script compila, roda cada cenário com arquivos de dados próprios em
+`exemplos/saida/` (fora do repositório) e mostra `OK` ou `FALHOU` para cada
+um.
 
 ## Onde uso a STL
 

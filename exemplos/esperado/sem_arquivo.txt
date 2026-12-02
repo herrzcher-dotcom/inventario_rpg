@@ -1,0 +1,85 @@
+Arquivo exemplos/saida/nao_existe.txt nao encontrado. Comecando com o inventario vazio.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Inventario vazio.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Inventario vazio.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Inventario vazio.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nenhuma acao registrada.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Erro: item nao encontrado: Pocao.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Item nao encontrado: Pocao.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Dados salvos em exemplos/saida/nao_existe.txt.

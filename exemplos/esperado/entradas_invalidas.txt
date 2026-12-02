@@ -1,0 +1,255 @@
+Arquivo exemplos/saida/teste.txt nao encontrado. Comecando com o inventario vazio.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Opcao invalida.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Opcao invalida.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Opcao invalida.
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Categoria (arma, armadura, consumivel, diverso): Peso de uma unidade (kg): Erro: digite um numero valido ('pesado' nao serve).
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Categoria (arma, armadura, consumivel, diverso): Peso de uma unidade (kg): Erro: digite um numero valido ('12abc' nao serve).
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Categoria (arma, armadura, consumivel, diverso): Peso de uma unidade (kg): Quantidade: Erro: digite um numero inteiro valido ('dois' nao serve).
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Categoria (arma, armadura, consumivel, diverso): Peso de uma unidade (kg): Quantidade: Erro: digite um numero inteiro valido ('99999999999' nao serve).
+
+=== Inventario de Aventureiro (0.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Categoria (arma, armadura, consumivel, diverso): Peso de uma unidade (kg): Quantidade: Coletado: 1x Escudo.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Categoria (arma, armadura, consumivel, diverso): Peso de uma unidade (kg): Quantidade: Erro: peso excedido: carregando 12.00 kg, a coleta soma 80.00 kg e o limite e 50.00 kg.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Categoria (arma, armadura, consumivel, diverso): Peso de uma unidade (kg): Quantidade: Erro: categoria invalida: 'roupa' (aceitas: arma, armadura, consumivel, diverso).
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Erro: o nome nao pode conter ';'.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Erro: o nome nao pode ser vazio.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Erro: so itens da categoria consumivel podem ser usados ('Escudo' e armadura).
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Erro: item nao encontrado: Lanterna.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Quantidade: Erro: so existem 1 unidade(s) de Escudo.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Item nao encontrado: Lanterna.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Novo nome: Nova forca (1 a 10): Erro: o personagem carrega 12.00 kg e a nova carga maxima seria 10.00 kg.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Novo nome: Nova forca (1 a 10): Erro: digite um numero inteiro valido ('xyz' nao serve).
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Novo nome: Nova forca (1 a 10): Erro: a forca deve ir de 1 a 10.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Item                    Categoria     Qtd  Peso un.     Total
+Escudo                  armadura        1     12.00     12.00
+Carregando 12.00 de 50.00 kg.
+
+=== Inventario de Aventureiro (12.00 / 50.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Dados salvos em exemplos/saida/teste.txt.

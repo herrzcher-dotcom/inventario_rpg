@@ -1,0 +1,3 @@
+PERSONAGEM;Gimli;7
+ITEM;Machado;arma;3.5;1
+ITEM;Racao;consumivel;muito;4

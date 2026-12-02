@@ -1,0 +1,3 @@
+PERSONAGEM;Thorin;6
+ITEM;Espada curta;arma;2.5;1
+ITEM;Pocao de cura;consumivel;0.3;4

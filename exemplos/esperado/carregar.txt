@@ -1,0 +1,40 @@
+Dados carregados de exemplos/saida/teste.txt: 2 item(ns).
+
+=== Inventario de Thorin (3.70 / 60.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Item                    Categoria     Qtd  Peso un.     Total
+Espada curta            arma            1      2.50      2.50
+Pocao de cura           consumivel      4      0.30      1.20
+Carregando 3.70 de 60.00 kg.
+
+=== Inventario de Thorin (3.70 / 60.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nenhuma acao registrada.
+
+=== Inventario de Thorin (3.70 / 60.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Dados salvos em exemplos/saida/teste.txt.
