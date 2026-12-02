@@ -57,8 +57,8 @@ Menu com opções numeradas:
 
 ## Quando algo dá errado
 
-- **Item não existe** (usar ou descartar): mostra `Item nao encontrado: <nome>`
-  e volta ao menu.
+- **Item não existe** (usar ou descartar): mostra
+  `Erro: item nao encontrado: <nome>.` e volta ao menu.
 - **Usar item que não é consumível**: mostra que só consumíveis podem ser
   usados.
 - **Descartar mais do que tem**: mostra quantas unidades existem e não

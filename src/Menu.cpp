@@ -168,7 +168,9 @@ void Menu::opcaoUsar() {
 void Menu::opcaoDescartar() {
     string nome = lerTexto("Nome do item: ");
     if (!personagem.getInventario().contem(nome)) {
-        cout << "Item nao encontrado: " << nome << "." << endl;
+        // Mesma mensagem da excecao do Inventario, para o usuario ver o
+        // mesmo texto ao usar e ao descartar.
+        cout << "Erro: item nao encontrado: " << nome << "." << endl;
         return;
     }
     int quantidade = lerInteiro("Quantidade: ");

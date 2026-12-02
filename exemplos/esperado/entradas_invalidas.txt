@@ -190,7 +190,7 @@ Opcao: Nome do item: Quantidade: Erro: so existem 1 unidade(s) de Escudo.
 7) Historico
 8) Alterar personagem
 0) Salvar e sair
-Opcao: Nome do item: Item nao encontrado: Lanterna.
+Opcao: Nome do item: Erro: item nao encontrado: Lanterna.
 
 === Inventario de Aventureiro (12.00 / 50.00 kg) ===
 1) Coletar item

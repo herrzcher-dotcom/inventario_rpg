@@ -70,7 +70,7 @@ Opcao: Nome do item: Erro: item nao encontrado: Pocao.
 7) Historico
 8) Alterar personagem
 0) Salvar e sair
-Opcao: Nome do item: Item nao encontrado: Pocao.
+Opcao: Nome do item: Erro: item nao encontrado: Pocao.
 
 === Inventario de Aventureiro (0.00 / 50.00 kg) ===
 1) Coletar item
