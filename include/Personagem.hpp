@@ -32,6 +32,9 @@ public:
 
     // Da mais recente para a mais antiga.
     std::list<std::string> getHistorico() const;
+    // Usado depois de carregar do arquivo, para o carregamento nao
+    // aparecer como "Coletou..." no historico.
+    void limparHistorico();
 
     static const int FORCA_MINIMA = 1;
     static const int FORCA_MAXIMA = 10;

@@ -38,12 +38,10 @@ Menu com opções numeradas:
 6. **Peso por categoria**: o peso total de cada categoria que tem itens.
 7. **Histórico**: as últimas ações, da mais recente para a mais antiga.
 8. **Alterar personagem**: pede novo nome e nova força.
-0. **Sair**.
+0. **Salvar e sair**.
 
 ## Regras
 
-- O sistema começa com o personagem `Aventureiro`, força 5, e o
-  inventário vazio.
 - O nome do item não pode ser vazio nem conter `;`. Maiúsculas e minúsculas
   contam: `Pocao` e `pocao` são itens diferentes. Espaços no começo e no fim
   são ignorados.
@@ -74,8 +72,30 @@ Menu com opções numeradas:
   força): mostra que o número é inválido e volta ao menu. O programa nunca
   fecha por causa disso.
 - **Opção que não existe**: mostra `Opcao invalida.`
-- **Fim da entrada** (Ctrl+D ou fim do arquivo de exemplo): sai, como na
-  opção 0.
+- **Fim da entrada** (Ctrl+D ou fim do arquivo de exemplo): salva e sai,
+  como na opção 0.
+
+## Arquivo de dados
+
+- Ao sair, os dados são salvos em `inventario.txt` (ou no arquivo passado na
+  linha de comando: `./sistema outro.txt`).
+- Ao iniciar, se o arquivo existir, os dados são carregados. Se não existir,
+  o sistema começa com o personagem padrão `Aventureiro`, força 5, e o
+  inventário vazio.
+- Formato: um registro por linha, campos separados por `;`. A primeira linha
+  é o personagem e as outras são os itens:
+
+```text
+PERSONAGEM;Aventureiro;5
+ITEM;Espada curta;arma;2.5;1
+ITEM;Pocao de cura;consumivel;0.3;3
+```
+
+- Se o arquivo existir mas estiver com problema (linha em formato errado,
+  número inválido, categoria inválida, item repetido, peso acima da carga),
+  o sistema avisa qual linha deu problema, guarda uma cópia do arquivo em
+  `<arquivo>.bak` e começa vazio, sem fechar.
+- Se não for possível salvar ao sair, o sistema avisa.
 
 ## Classes que eu imagino
 
@@ -84,6 +104,7 @@ Menu com opções numeradas:
 - `Inventario`: guarda os itens, aplica as regras de peso, de categoria e de
   quantidade.
 - `Personagem`: nome, força, o inventário e o histórico de ações.
+- `Repositorio`: salva e carrega o personagem e os itens no arquivo de texto.
 - `Menu`: a interface. Lê do teclado, chama as outras classes e mostra os
   resultados e os erros.
 
@@ -91,7 +112,7 @@ Menu com opções numeradas:
 
 ```text
 === Inventario de Aventureiro (0.0 / 50.0 kg) ===
-1) Coletar item ... 0) Sair
+1) Coletar item ... 0) Salvar e sair
 Opcao: 1
 Nome do item: Pocao de cura
 Categoria (arma, armadura, consumivel, diverso): consumivel

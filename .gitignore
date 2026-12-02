@@ -3,3 +3,6 @@ sistema.exe
 *.o
 *.db
 .DS_Store
+inventario.txt
+*.bak
+exemplos/saida/

@@ -6,20 +6,24 @@
 
 #include "Item.hpp"
 #include "Personagem.hpp"
+#include "Repositorio.hpp"
 
 // A interface em modo texto. E a unica parte do sistema que usa cin e
 // cout, e e aqui que ficam os try/catch: as outras classes lancam a
 // excecao e o Menu mostra a mensagem e volta para as opcoes.
 class Menu {
 public:
-    Menu();
+    explicit Menu(const Repositorio& repositorio);
 
-    // Mostra o menu ate o usuario sair.
+    // Carrega os dados, mostra o menu ate o usuario sair e salva.
     void executar();
 
 private:
+    Repositorio repositorio;
     Personagem personagem;
 
+    void carregarDados();
+    void salvarDados();
     void mostrarOpcoes() const;
     void mostrarTabela(const std::vector<Item>& itens) const;
 

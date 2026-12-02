@@ -1,10 +1,11 @@
 # Inventário de RPG
 
-Atividade da Unidade 2 de Linguagem de Programação I. Leia
+Atividade das Unidades 2 e 3 de Linguagem de Programação I. Leia
 `ENUNCIADO.md` antes de começar.
 
 Controla a mochila de um personagem de RPG: coletar, usar e descartar itens,
-com itens que se acumulam e limite de peso pela força do personagem. A
+com itens que se acumulam e limite de peso pela força do personagem. Os
+dados ficam salvos num arquivo de texto entre uma execução e outra. A
 descrição completa está em `DESCRICAO.md`.
 
 ## Arquivos
@@ -22,6 +23,7 @@ descrição completa está em `DESCRICAO.md`.
 │   ├── Item.hpp
 │   ├── Inventario.hpp
 │   ├── Personagem.hpp
+│   ├── Repositorio.hpp   salvar e carregar em arquivo
 │   └── Menu.hpp          a interface (único lugar com cin, cout e try/catch)
 └── src/                um .cpp por classe, mais o main.cpp
 ```
@@ -32,6 +34,10 @@ descrição completa está em `DESCRICAO.md`.
 g++ -std=c++11 -Wall -Wextra src/*.cpp -Iinclude -o sistema
 ./sistema
 ```
+
+Os dados ficam em `inventario.txt`, na pasta de onde o programa foi
+executado. Para usar outro arquivo: `./sistema outro.txt`. O arquivo de
+dados não entra no repositório (está no `.gitignore`).
 
 ## Testes
 
@@ -59,3 +65,19 @@ Escreva com as suas palavras:
 - Um pedido que deu certo, e por que você acha que deu certo:
 - Um pedido que deu errado, o que veio errado e como você mudou o pedido:
 - Uma coisa que a IA sugeriu e você recusou, e por quê:
+
+## Evolução
+
+### Arquivo
+- O que pedi à IA:
+- O que encontrei ao ler o código (ela fez o que eu pedi? algo veio
+  diferente?):
+
+### Exceções
+- O que pedi à IA:
+- O que encontrei ao ler o código (onde lança, onde trata, o que o usuário vê):
+
+### Revisão
+- O que a IA apontou, e os dois problemas que corrigi:
+- Um problema que a IA apontou e eu não corrigi, e por quê (ou, se ela só
+  acertou, uma coisa que ela errou):

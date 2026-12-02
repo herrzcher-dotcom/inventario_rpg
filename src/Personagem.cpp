@@ -84,3 +84,7 @@ const Inventario& Personagem::getInventario() const {
 list<string> Personagem::getHistorico() const {
     return historico;
 }
+
+void Personagem::limparHistorico() {
+    historico.clear();
+}

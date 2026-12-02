@@ -26,12 +26,15 @@ static string minusculas(string texto) {
     return texto;
 }
 
-// O personagem comeca com o padrao da DESCRICAO.
-Menu::Menu() : personagem("Aventureiro", 5) {
+// O personagem comeca com o padrao da DESCRICAO e e trocado pelo do
+// arquivo em carregarDados, se o arquivo existir.
+Menu::Menu(const Repositorio& repositorio)
+    : repositorio(repositorio), personagem("Aventureiro", 5) {
 }
 
 void Menu::executar() {
     cout << fixed << setprecision(2);   // pesos sempre com 2 casas
+    carregarDados();
 
     while (true) {
         mostrarOpcoes();
@@ -75,6 +78,38 @@ void Menu::executar() {
             break;
         }
     }
+    salvarDados();
+}
+
+void Menu::carregarDados() {
+    if (!repositorio.existe()) {
+        cout << "Arquivo " << repositorio.getArquivo()
+             << " nao encontrado. Comecando com o inventario vazio." << endl;
+        return;
+    }
+    try {
+        personagem = repositorio.carregar();
+        cout << "Dados carregados de " << repositorio.getArquivo() << ": "
+             << personagem.getInventario().listarPorNome().size() << " item(ns)." << endl;
+    } catch (const exception& e) {
+        cout << "Erro ao carregar " << repositorio.getArquivo() << ": " << e.what() << "." << endl;
+        try {
+            string copia = repositorio.fazerBackup();
+            cout << "Uma copia do arquivo foi guardada em " << copia << "." << endl;
+        } catch (const exception& e2) {
+            cout << "Erro: " << e2.what() << "." << endl;
+        }
+        cout << "Comecando com o inventario vazio." << endl;
+    }
+}
+
+void Menu::salvarDados() {
+    try {
+        repositorio.salvar(personagem);
+        cout << "Dados salvos em " << repositorio.getArquivo() << "." << endl;
+    } catch (const exception& e) {
+        cout << "Erro ao salvar: " << e.what() << "." << endl;
+    }
 }
 
 void Menu::mostrarOpcoes() const {
@@ -90,7 +125,7 @@ void Menu::mostrarOpcoes() const {
          << "6) Peso por categoria" << endl
          << "7) Historico" << endl
          << "8) Alterar personagem" << endl
-         << "0) Sair" << endl
+         << "0) Salvar e sair" << endl
          << "Opcao: ";
 }
 
