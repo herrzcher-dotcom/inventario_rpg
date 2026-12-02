@@ -1,23 +1,29 @@
-# Nome do sistema
+# Inventário de RPG
 
-Atividade da Unidade 2 de Linguagem de Programação I. Leia `ENUNCIADO.md`
-antes de começar.
+Atividade da Unidade 2 de Linguagem de Programação I. Leia
+`ENUNCIADO.md` antes de começar.
 
-Uma frase dizendo o que o sistema faz. A descrição completa está em
-`DESCRICAO.md`.
+Controla a mochila de um personagem de RPG: coletar, usar e descartar itens,
+com itens que se acumulam e limite de peso pela força do personagem. A
+descrição completa está em `DESCRICAO.md`.
 
 ## Arquivos
 
 ```text
 .
-├── AGENTS.md       regras que a IA lê antes de cada pedido
-├── DESCRICAO.md    a descrição do sistema, escrita por você
-├── ENUNCIADO.md    a atividade
-├── PLANO.md        o plano feito com a IA (criado na etapa 3)
-├── README.md       este arquivo
-├── exemplos/       arquivos de entrada para testar
-├── include/        um .hpp por classe
-└── src/            um .cpp por classe, mais a interface
+├── AGENTS.md           regras que a IA lê antes de cada pedido
+├── DESCRICAO.md        a descrição do sistema
+├── ENUNCIADO.md        a atividade da Unidade 2
+├── PLANO.md            o plano feito com a IA
+├── README.md           este arquivo
+├── compile_flags.txt   flags para o editor (clangd) achar a pasta include/
+├── exemplos/           arquivos de entrada para testar
+├── include/            um .hpp por classe
+│   ├── Item.hpp
+│   ├── Inventario.hpp
+│   ├── Personagem.hpp
+│   └── Menu.hpp          a interface (único lugar com cin, cout e try/catch)
+└── src/                um .cpp por classe, mais o main.cpp
 ```
 
 ## Compilar e executar
@@ -27,8 +33,13 @@ g++ -std=c++11 -Wall -Wextra src/*.cpp -Iinclude -o sistema
 ./sistema
 ```
 
-Se o comando mudar, atualize esta seção. Na correção eu vou usar o que
-estiver escrito aqui.
+## Testes
+
+Cada arquivo de `exemplos/` é uma sequência de entradas do menu:
+
+```bash
+./sistema < exemplos/cenario1.txt
+```
 
 ## Onde uso a STL
 

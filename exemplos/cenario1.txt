@@ -1,0 +1,31 @@
+1
+Pocao de cura
+consumivel
+0,3
+3
+1
+Espada curta
+Arma
+2.5
+1
+1
+Corda
+diverso
+1.2
+2
+1
+Pocao de cura
+2
+2
+Pocao de cura
+3
+Corda
+2
+4
+5
+6
+7
+8
+Thorin
+6
+0
