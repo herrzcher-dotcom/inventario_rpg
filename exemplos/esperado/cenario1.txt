@@ -70,7 +70,7 @@ Opcao: Nome do item: Usou 1x Pocao de cura. Restam 4.
 7) Historico
 8) Alterar personagem
 0) Salvar e sair
-Opcao: Nome do item: Quantidade: Descartou 2x Corda. Restam 0.
+Opcao: Nome do item: Quantidade: Descartou 2x Corda. Corda saiu do inventario.
 
 === Inventario de Aventureiro (3.70 / 50.00 kg) ===
 1) Coletar item

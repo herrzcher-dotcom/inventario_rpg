@@ -26,6 +26,7 @@ private:
     void salvarDados();
     void mostrarOpcoes() const;
     void mostrarTabela(const std::vector<Item>& itens) const;
+    void mostrarRestantes(const std::string& nome, int restam) const;
 
     void opcaoColetar();
     void opcaoUsar();

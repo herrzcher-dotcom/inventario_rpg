@@ -27,7 +27,7 @@ Menu com opções numeradas:
    unidade.
 2. **Usar item**: pede o nome. Só itens da categoria `consumivel` podem ser
    usados; cada uso gasta uma unidade. Quando a quantidade chega a zero, o
-   item sai do inventário.
+   item sai do inventário e o sistema avisa (`Pocao saiu do inventario.`).
 3. **Descartar item**: pede o nome e a quantidade. Se a quantidade for igual
    à que existe, o item sai do inventário.
 4. **Ver inventário**: mostra os itens em ordem alfabética, com categoria,

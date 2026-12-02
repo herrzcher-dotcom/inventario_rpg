@@ -162,7 +162,8 @@ void Menu::opcaoColetar() {
 void Menu::opcaoUsar() {
     string nome = lerTexto("Nome do item: ");
     int restam = personagem.usar(nome);
-    cout << "Usou 1x " << nome << ". Restam " << restam << "." << endl;
+    cout << "Usou 1x " << nome << ". ";
+    mostrarRestantes(nome, restam);
 }
 
 void Menu::opcaoDescartar() {
@@ -175,7 +176,16 @@ void Menu::opcaoDescartar() {
     }
     int quantidade = lerInteiro("Quantidade: ");
     int restam = personagem.descartar(nome, quantidade);
-    cout << "Descartou " << quantidade << "x " << nome << ". Restam " << restam << "." << endl;
+    cout << "Descartou " << quantidade << "x " << nome << ". ";
+    mostrarRestantes(nome, restam);
+}
+
+void Menu::mostrarRestantes(const string& nome, int restam) const {
+    if (restam == 0) {
+        cout << nome << " saiu do inventario." << endl;
+    } else {
+        cout << "Restam " << restam << "." << endl;
+    }
 }
 
 void Menu::opcaoVerInventario() const {
