@@ -33,6 +33,7 @@ private:
     std::string arquivo;
 
     static std::vector<std::string> separar(const std::string& linha);
+    static std::string aparar(const std::string& texto);
     static int paraInteiro(const std::string& texto, int numeroLinha);
     static double paraDecimal(const std::string& texto, int numeroLinha);
     static std::string erroNaLinha(int numeroLinha, const std::string& msg);

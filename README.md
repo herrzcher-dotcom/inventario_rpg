@@ -50,6 +50,7 @@ Cada arquivo de `exemplos/` é uma sequência de entradas do menu:
 | `entradas_invalidas.txt` | texto onde se espera número, opção inexistente, categoria inválida, peso excedido, nome vazio ou com `;`, item inexistente, força fora do intervalo |
 | `sem_arquivo.txt` | começa sem arquivo de dados: listas vazias e item inexistente |
 | `corrompido.txt` + `dados_corrompidos.txt` | arquivo de dados com uma linha errada: avisa, guarda `.bak` e começa vazio |
+| `nome_com_espaco.txt` + `dados_com_espaco.txt` | arquivo com nomes cercados de espaços: carrega aparado, dá para descartar pelo nome e salva sem os espaços |
 | `fim_sem_sair.txt` | a entrada acaba no meio de uma coleta, sem a opção 0: salva e sai |
 | `falha_ao_salvar.txt` | simula disco cheio (só no script, com `ulimit -f 0`): o sistema avisa que não salvou e o arquivo antigo fica intacto |
 

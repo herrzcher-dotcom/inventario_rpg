@@ -30,6 +30,14 @@ rm -f "$S/teste.txt"
 cp exemplos/dados_corrompidos.txt "$S/corrompido.txt"
 ./sistema "$S/corrompido.txt" < exemplos/corrompido.txt > "$S/corrompido_saida.txt"
 
+# nomes com espaco no comeco e no fim dentro do arquivo: tem que carregar
+# aparado ("Machado", nao " Machado"), dar para descartar pelo nome digitado
+# no menu e salvar de volta sem os espacos. Usa uma copia do arquivo.
+cp exemplos/dados_com_espaco.txt "$S/espaco.txt"
+./sistema "$S/espaco.txt" < exemplos/nome_com_espaco.txt > "$S/nome_com_espaco.txt"
+echo "--- arquivo salvo:" >> "$S/nome_com_espaco.txt"
+cat "$S/espaco.txt" >> "$S/nome_com_espaco.txt"
+
 # a entrada acaba no meio de uma coleta, sem a opcao 0: salva e sai.
 rm -f "$S/teste.txt"
 ./sistema "$S/teste.txt" < exemplos/fim_sem_sair.txt > "$S/fim_sem_sair.txt"

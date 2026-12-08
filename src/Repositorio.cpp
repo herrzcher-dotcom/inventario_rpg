@@ -98,7 +98,7 @@ Personagem Repositorio::carregar() const {
                 throw runtime_error(erroNaLinha(numeroLinha,
                                                 "PERSONAGEM precisa de 3 campos (PERSONAGEM;nome;forca)"));
             }
-            nome = campos[1];
+            nome = aparar(campos[1]);
             forca = paraInteiro(campos[2], numeroLinha);
             achouPersonagem = true;
         } else if (campos[0] == "ITEM") {
@@ -106,11 +106,16 @@ Personagem Repositorio::carregar() const {
                 throw runtime_error(erroNaLinha(numeroLinha,
                                                 "ITEM precisa de 5 campos (ITEM;nome;categoria;peso;quantidade)"));
             }
-            Item item(campos[1], campos[2], paraDecimal(campos[3], numeroLinha),
+            // O menu tira os espacos do comeco e do fim do que o usuario
+            // digita. Se o arquivo tiver " Machado", sem aparar aqui o item
+            // ficaria com um nome que ninguem consegue digitar no menu.
+            string nomeItem = aparar(campos[1]);
+            Item item(nomeItem, campos[2], paraDecimal(campos[3], numeroLinha),
                       paraInteiro(campos[4], numeroLinha));
-            // find usa o operator== do Item (compara pelo nome).
+            // find usa o operator== do Item (compara pelo nome). Como o nome
+            // ja foi aparado, "Machado" e " Machado" contam como repetidos.
             if (find(itens.begin(), itens.end(), item) != itens.end()) {
-                throw runtime_error(erroNaLinha(numeroLinha, "item repetido: " + campos[1]));
+                throw runtime_error(erroNaLinha(numeroLinha, "item repetido: " + nomeItem));
             }
             itens.push_back(item);
         } else {
@@ -158,6 +163,17 @@ vector<string> Repositorio::separar(const string& linha) {
         campos.push_back("");
     }
     return campos;
+}
+
+// Tira os espacos (e tabs) do comeco e do fim: "  Machado " vira "Machado".
+// E a mesma regra que o Menu aplica ao que o usuario digita.
+string Repositorio::aparar(const string& texto) {
+    size_t inicio = texto.find_first_not_of(" \t");
+    if (inicio == string::npos) {
+        return "";   // so espacos: vira nome vazio, e o validarNome recusa
+    }
+    size_t fim = texto.find_last_not_of(" \t");
+    return texto.substr(inicio, fim - inicio + 1);
 }
 
 // Converte com istringstream e confere se o texto inteiro foi usado:

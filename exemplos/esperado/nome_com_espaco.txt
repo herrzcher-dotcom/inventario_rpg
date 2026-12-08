@@ -1,0 +1,69 @@
+Dados carregados de exemplos/saida/espaco.txt: 2 item(ns).
+
+=== Inventario de Gimli (5.90 / 70.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Item                    Categoria     Qtd  Peso un.     Total
+Corda                   diverso         2      1.20      2.40
+Machado                 arma            1      3.50      3.50
+Carregando 5.90 de 70.00 kg.
+
+=== Inventario de Gimli (5.90 / 70.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Quantidade: Descartou 1x Machado. Machado saiu do inventario.
+
+=== Inventario de Gimli (2.40 / 70.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Nome do item: Quantidade: Descartou 1x Corda. Restam 1.
+
+=== Inventario de Gimli (1.20 / 70.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Item                    Categoria     Qtd  Peso un.     Total
+Corda                   diverso         1      1.20      1.20
+Carregando 1.20 de 70.00 kg.
+
+=== Inventario de Gimli (1.20 / 70.00 kg) ===
+1) Coletar item
+2) Usar item
+3) Descartar item
+4) Ver inventario
+5) Itens do mais leve ao mais pesado
+6) Peso por categoria
+7) Historico
+8) Alterar personagem
+0) Salvar e sair
+Opcao: Dados salvos em exemplos/saida/espaco.txt.
+--- arquivo salvo:
+PERSONAGEM;Gimli;7
+ITEM;Corda;diverso;1.2;1
