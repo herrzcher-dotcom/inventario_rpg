@@ -6,3 +6,4 @@ sistema.exe
 inventario.txt
 *.bak
 exemplos/saida/
+*.tmp

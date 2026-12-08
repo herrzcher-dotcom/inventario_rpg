@@ -1,6 +1,7 @@
 #include "Repositorio.hpp"
 
 #include <algorithm>
+#include <cstdio>   // rename e remove
 #include <fstream>
 #include <iomanip>
 #include <sstream>
@@ -21,10 +22,16 @@ bool Repositorio::existe() const {
     return entrada.is_open();
 }
 
+// Grava primeiro num arquivo temporario e so troca pelo arquivo de verdade
+// quando a gravacao inteira deu certo. Abrir o ofstream direto no arquivo
+// de dados apagaria o conteudo antigo na hora; se a gravacao falhasse
+// depois (disco cheio, por exemplo), os dados antigos e os novos se
+// perdiam.
 void Repositorio::salvar(const Personagem& personagem) const {
-    ofstream saida(arquivo.c_str());
+    string temporario = arquivo + ".tmp";
+    ofstream saida(temporario.c_str());
     if (!saida.is_open()) {
-        throw runtime_error("nao consegui abrir " + arquivo + " para escrita");
+        throw runtime_error("nao consegui abrir " + temporario + " para escrita");
     }
     // 10 digitos significativos: o peso volta igual ao que foi salvo.
     saida << setprecision(10);
@@ -35,8 +42,24 @@ void Repositorio::salvar(const Personagem& personagem) const {
         saida << "ITEM;" << itens[i].getNome() << ";" << itens[i].getCategoria() << ";"
               << itens[i].getPeso() << ";" << itens[i].getQuantidade() << "\n";
     }
+
+    // O ofstream guarda o texto na memoria e so grava no disco aos poucos.
+    // O close() grava o que faltou; se isso falhar, o "saida" fica em erro.
+    // Por isso a conferencia vem DEPOIS do close, e nao antes.
+    saida.close();
     if (!saida) {
-        throw runtime_error("erro ao escrever em " + arquivo);
+        remove(temporario.c_str());
+        throw runtime_error("erro ao escrever em " + temporario +
+                            "; o arquivo " + arquivo + " ficou como estava");
+    }
+
+    // rename troca o arquivo antigo pelo novo. No Windows ele falha se o
+    // destino ja existe; nesse caso apaga o antigo e tenta de novo.
+    if (rename(temporario.c_str(), arquivo.c_str()) != 0) {
+        remove(arquivo.c_str());
+        if (rename(temporario.c_str(), arquivo.c_str()) != 0) {
+            throw runtime_error("nao consegui trocar " + arquivo + " por " + temporario);
+        }
     }
 }
 

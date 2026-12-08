@@ -34,6 +34,19 @@ cp exemplos/dados_corrompidos.txt "$S/corrompido.txt"
 rm -f "$S/teste.txt"
 ./sistema "$S/teste.txt" < exemplos/fim_sem_sair.txt > "$S/fim_sem_sair.txt"
 
+# falha ao salvar: simula disco cheio com "ulimit -f 0" (nenhum arquivo
+# pode crescer). O sistema tem que avisar e o arquivo antigo tem que
+# continuar igual. Usa uma copia do arquivo salvo pelo cenario1. A saida
+# passa por um "cat" de fora do limite, senao ela tambem nao seria gravada.
+cp "$S/arquivo_salvo.txt" "$S/falha.txt"
+bash -c 'trap "" XFSZ; ulimit -f 0; ./sistema "$1/falha.txt" < exemplos/falha_ao_salvar.txt' _ "$S" \
+    | cat > "$S/falha_ao_salvar.txt"
+if cmp -s "$S/falha.txt" "$S/arquivo_salvo.txt" && [ ! -e "$S/falha.txt.tmp" ]; then
+    echo "arquivo antigo intacto e sem .tmp sobrando" >> "$S/falha_ao_salvar.txt"
+else
+    echo "ARQUIVO ANTIGO ALTERADO OU .tmp SOBRANDO" >> "$S/falha_ao_salvar.txt"
+fi
+
 shopt -s nullglob
 esperados=(exemplos/esperado/*.txt)
 if [ ${#esperados[@]} -eq 0 ]; then

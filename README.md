@@ -51,6 +51,7 @@ Cada arquivo de `exemplos/` é uma sequência de entradas do menu:
 | `sem_arquivo.txt` | começa sem arquivo de dados: listas vazias e item inexistente |
 | `corrompido.txt` + `dados_corrompidos.txt` | arquivo de dados com uma linha errada: avisa, guarda `.bak` e começa vazio |
 | `fim_sem_sair.txt` | a entrada acaba no meio de uma coleta, sem a opção 0: salva e sai |
+| `falha_ao_salvar.txt` | simula disco cheio (só no script, com `ulimit -f 0`): o sistema avisa que não salvou e o arquivo antigo fica intacto |
 
 Para rodar um cenário à mão (o `rm` garante que ele começa sem arquivo):
 
